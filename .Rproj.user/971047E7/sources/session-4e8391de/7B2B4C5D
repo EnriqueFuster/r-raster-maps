@@ -1,0 +1,24 @@
+{
+    "id": "7B2B4C5D",
+    "path": "C:/Users/Usuario/code/r-raster-maps/scripts/get_copernicus_dem.R",
+    "project_path": "scripts/get_copernicus_dem.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1772401562344.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1767731528,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1767731528,
+    "read_only": false,
+    "read_only_alternatives": []
+}
