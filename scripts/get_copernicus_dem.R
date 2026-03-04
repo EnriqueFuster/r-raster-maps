@@ -1,4 +1,4 @@
-download_copernicus_dem <- function(bbox) {
+get_copernicus_dem <- function(bbox) {
   require(terra)
   require(httr)
   
